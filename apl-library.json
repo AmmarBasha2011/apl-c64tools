@@ -1,20 +1,20 @@
 {
-  "name": "c64tools",
-  "package": "c64tools",
-  "version": "1.0.0",
-  "title": "مكتبة c64tools — مكتبة c64tools للغة APL للغة APL",
-  "description": "مكتبة c64tools للغة APL. كلمات عربية للغة APL تلف حزمة c64tools.",
-  "entry": "c64tools_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "c64tools"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "c64tools"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-c64tools"
+ "name": "c64tools",
+ "package": "c64tools",
+ "version": "1.0.0",
+ "title": "مكتبة c64tools للغة APL",
+ "description": "مكتبة c64tools للغة APL. كلمات عربية للغة APL تلف حزمة c64tools.",
+ "entry": "c64tools_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "c64tools"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "c64tools"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-c64tools"
 }
