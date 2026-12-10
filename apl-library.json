@@ -3,7 +3,7 @@
  "package": "c64tools",
  "version": "1.0.0",
  "title": "مكتبة c64tools للغة APL",
- "description": "مكتبة c64tools للغة APL. كلمات عربية للغة APL تلف حزمة c64tools.",
+ "description": "أدوات لجهاز كومودور 64 بأسماء عربية: تجميع الحروف وتحويل مجموعاتها إلى صور.",
  "entry": "c64tools_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
