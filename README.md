@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة c64tools للغة APL
 
 مكتبة c64tools للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `c64tools`.
